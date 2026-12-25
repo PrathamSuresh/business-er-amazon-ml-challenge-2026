@@ -91,4 +91,4 @@ python3 utils/validate_submission.py --matching output/matching_results.tsv \
 
 - Pratham S
 - Kowshik M
-- Pradhyumna KA
+- Pradhyumna K A.
