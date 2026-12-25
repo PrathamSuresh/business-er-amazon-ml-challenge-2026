@@ -90,6 +90,5 @@ python3 utils/validate_submission.py --matching output/matching_results.tsv \
 ## Team
 
 - Pratham S
-- Muhammed Vaseem Pallikal
 - Kowshik M
 - Pradhyumna KA
