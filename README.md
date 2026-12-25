@@ -86,3 +86,10 @@ macro F0.5. Validate the output format with the organisers' script:
 python3 utils/validate_submission.py --matching output/matching_results.tsv \
     --candidate output/candidate_pairs.tsv --test-dir dataset/test
 ```
+
+## Team
+
+- Pratham S
+- Muhammed Vaseem Pallikal
+- Kowshik M
+- Pradhyumna KA
